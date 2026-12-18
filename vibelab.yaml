@@ -1,0 +1,46 @@
+app:
+  id: "7720297270171729974"
+  name: 客厅影院
+  slogan: 两台头显共享一块银幕，一人选片，身边的人自动加入。
+  description: |-
+    你坐在沙发左边，朋友坐在右边。戴上头显，你们看向同一面墙，看到同一块银幕。你选一部旅行短片，朋友就能跟着看。指着画面说“看那边的热气球”时，两个人看的正是同一个镜头。
+
+    客厅影院让两台 PICO 头显在同一空间里共享影片、银幕位置和播放进度。两台设备连上同一个可信 Wi-Fi，打开应用并允许空间数据访问。一人选片，另一人留在首页。只有一场放映时，应用会自动加入，无需创建房间或输入口令。
+
+    - **一人放映，两人同看**　选本机影片或试播内置样片，另一台头显自动跟看。
+    - **共享银幕位置**　环顾周围，应用根据两边的空间网格对齐银幕。放映端移动银幕，同看端随之更新。空间信息不足时，可先用随身巨幕观看。
+    - **共同控制进度**　两个人都能暂停、继续、调整进度，还能给对方发一个「好看」。
+    - **保留个人视角**　想细看时可以单独定格副屏，大家的放映照常继续。
+
+    适合和家人重温旅行、与朋友一起看电影。请使用允许设备互访的可信独立网络。当前没有设备身份认证，请勿共享私密内容。
+  tags:
+    - vibelab_server_vibe_app_tag_media_entertainment
+  category: application
+  icon: assets/icon.jpg
+  landscape: assets/landscape.png
+  detail_images:
+    - assets/detail-1.png
+    - assets/detail-2.png
+    - assets/detail-3.png
+    - assets/detail-4.png
+    - assets/detail-5.png
+  videos:
+    - file: assets/demo.mp4
+      cover: assets/video-cover.png
+version:
+  name: V1.0.0
+  notes: |-
+    - 新增局域网自动发现，一人选片后，空闲的同看端可自动加入单场放映。
+    - 使用 PICO 空间网格对齐两端银幕，跟随贴墙位置变化更新。
+    - 支持双人共同控制进度和发送观影回应。
+    - 空间信息不足时可用随身巨幕，个人副屏可独立定格。
+  review_notes: 单机可试播内置样片。双机请连接同一可信 Wi-Fi 并允许空间数据访问。素材为模拟器实录，连续视频使用本地测试发送端，双真机对齐精度仍待现场验证。
+build:
+  repo_url: https://github.com/GoodZige/PicoSharedScreen
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Codex CLI
+  ai_model: GPT-6
+  features:
+    - mixed_reality
+  teammates: []

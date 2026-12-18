@@ -1,0 +1,17 @@
+.DS_Store
+/.pico-env.json
+/.pico/
+/assets/
+/.gradle/
+/.kotlin/
+/.idea/
+/local.properties
+/app/build/
+/build/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+*.iml
+.vibelab/
